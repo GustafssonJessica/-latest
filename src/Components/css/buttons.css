@@ -1,0 +1,14 @@
+.article-buttons {
+ 
+  border: black solid 1px;
+  border-radius: 15px;;
+  padding: 5px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.playButton{
+  font-size: 50px;
+}

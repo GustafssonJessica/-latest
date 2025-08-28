@@ -1,0 +1,20 @@
+.playlist-article{
+  display: flex;
+  flex-direction: row;
+    width: 200px;
+      height: 60px;
+      border: black 1px solid;
+}
+.playlistText{
+  display: flex;
+  flex-direction: column;
+}
+
+.playlistText p{
+  margin:3px;
+}
+
+.imgPlaylist{
+  height:60px;
+  width: 60px;
+}
